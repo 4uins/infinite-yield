@@ -13853,8 +13853,8 @@ spawn(function()
 end)
 
 --Configuration
-getgenv().Use_Displayname = false -- if true, put accounts displayname for bots | if false use the username of accounts
-getgenv().bots = {"Symnnz", "Tanjir0RenGoku"} --bots
+getgenv().Use_Displayname = true -- if true, put accounts displayname for bots | if false use the username of accounts
+getgenv().bots = {"MG_Undead", "larp"} --bots
 getgenv().owner = "do_ruins" --Owner (USER NAME, DO NOT PUT DISPLAYNAME)
 getgenv().nbbot = 2 -- Number of bots you want to use
 getgenv().prefix = "!" -- Prefix
